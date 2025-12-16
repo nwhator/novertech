@@ -18,8 +18,8 @@
                                                 alt="icon">
                                         </div>
                                         <div class="content">
-                                            <div class="counter">6K+</div>
-                                            <p class="text">Happy Clients</p>
+                                            <div class="counter">200+</div>
+                                            <p class="text">Installations Done</p>
                                         </div>
                                     </div>
                                 </div>
@@ -32,13 +32,12 @@
                                                 <img src="assets/images/icon/subTitle1_1.png" alt="icon">
                                                 About Us
                                             </span>
-                                            <h3> Harness the Sun Solar of Power Your Life </h3>
+                                            <h3>About Novertech</h3>
                                         </div>
                                     </div>
 
-                                    <p class="text">Solar energy is a sustainable power source harnessed from the sun's
-                                        rays, utilized in various applications to reduce carbon</p>
-                                    <h4>Solar Service providers offer a ran solutions for harnessing solar energy</h4>
+                                    <p class="text">Novertech provides reliable and cutting-edge technology solutions, specializing in solar installation, security systems, and advanced networking services.</p>
+                                    <h4>Clean installation, product quality, and dependable after-service support.</h4>
                                     <div class="about-contact-wrap">
                                         <div class="btn-wrapper wow fadeInRight" data-wow-delay="0.4s">
                                             <a class="gt-btn style1 gt-btn-icon-1" href="about.php">Read More</a>
@@ -48,7 +47,7 @@
                                                     alt="icon"></div>
                                             <div class="content">
                                                 <p class="text">Need help?</p>
-                                                <h6><a href="tel:232423423"> (307) 555-0133 </a></h6>
+                                                <h6><a href="contact.php">Contact Novertech</a></h6>
                                             </div>
                                         </div>
                                     </div>

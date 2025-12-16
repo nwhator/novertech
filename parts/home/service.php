@@ -8,15 +8,11 @@
                                     <div class="title-content">
                                         <span class="sub-title text-dark">
                                             <img src="assets/images/icon/subTitle1_1.png" alt="img">
-                                            Latest Service
+                                            Services
                                         </span>
-                                        <h3 class="wow fadeInUp" data-wow-delay="0.3s">Solar Energy for a <span>Solar
-                                                Power</span></h3>
-                                        <p class="splt-txt wow" data-splitting>Solar energy is a sustainable power
-                                            source harnessed from the sun's rays,
-                                            utilized in various applications to reduce carbon footprint and reliance on
-                                            non
-                                        </p>
+                                        <h3 class="wow fadeInUp" data-wow-delay="0.3s">Technology solutions built for <span>security</span>
+                                            and efficiency</h3>
+                                        <p class="splt-txt wow" data-splitting>From power and solar systems to surveillance, networking, intercom, fire alarms, and car GPS tracking, all installed professionally and supported after delivery.</p>
                                     </div>
                                 </div>
                                 <div class="service-card style1">
@@ -25,9 +21,8 @@
                                             <img src="assets/images/icon/serviceIcon1_1.png" alt="img">
                                         </div>
                                         <div class="content">
-                                            <h4><a href="service-details.php">Solar Energy for a Solar Power</a></h4>
-                                            <p>Solar energy is a sustainable power source harnessed from the sun's rays
-                                            </p>
+                                            <h4><a href="service-details.php">Solar Energy Solutions</a></h4>
+                                            <p>Reliable solar and inverter systems for steady, cost-saving power.</p>
                                         </div>
                                         <div class="btn-wrapper">
                                             <a class="gt-btn style5 gt-btn-icon-2" href="service-details.php">Read
@@ -44,9 +39,8 @@
                                                 <img src="assets/images/icon/serviceIcon1_2.png" alt="img">
                                             </div>
                                             <div class="content">
-                                                <h4><a href="service-details.php">Bright Sun Technologies</a></h4>
-                                                <p>Solar energy is a sustainable power source harnessed from the sun's
-                                                    rays</p>
+                                                <h4><a href="service-details.php">CCTV Surveillance Cameras</a></h4>
+                                                <p>High-definition monitoring with smart alerts and remote viewing.</p>
                                             </div>
                                             <div class="btn-wrapper">
                                                 <a class="gt-btn style5 gt-btn-icon-2" href="service-details.php">Read
@@ -60,9 +54,8 @@
                                                 <img src="assets/images/icon/serviceIcon1_3.png" alt="img">
                                             </div>
                                             <div class="content">
-                                                <h4><a href="service-details.php">Sun Power Innovations</a></h4>
-                                                <p>Solar energy is a sustainable power source harnessed from the sun's
-                                                    rays</p>
+                                                <h4><a href="service-details.php">Internet Networking</a></h4>
+                                                <p>Fast, stable networking for homes, offices, and large facilities.</p>
                                             </div>
                                             <div class="btn-wrapper">
                                                 <a class="gt-btn style5 gt-btn-icon-2" href="service-details.php">Read
@@ -80,9 +73,8 @@
                                                 <img src="assets/images/icon/serviceIcon1_4.png" alt="img">
                                             </div>
                                             <div class="content">
-                                                <h4><a href="service-details.php">Renew Solar Services</a></h4>
-                                                <p>Solar energy is a sustainable power source harnessed from the sun's
-                                                    rays</p>
+                                                <h4><a href="service-details.php">Car GPS Tracking</a></h4>
+                                                <p>Real-time tracking, alerts, and geofencing via a mobile app.</p>
                                             </div>
                                             <div class="btn-wrapper">
                                                 <a class="gt-btn style5 gt-btn-icon-2" href="service-details.php">Read

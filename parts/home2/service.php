@@ -6,9 +6,9 @@
                             <div class="title-content text-center">
                                 <span class="sub-title text-dark">
                                     <img src="assets/images/icon/subTitle1_1.png" alt="img">
-                                    Latest Service
+                                    Our Services
                                 </span>
-                                <h3>Solar Energy for a Solar Energy A Brighter</h3>
+                                <h3>Technology services that keep you connected and secure</h3>
                             </div>
                         </div>
                         <div class="row gy-5">
@@ -31,8 +31,8 @@
                                             </svg>
                                         </div>
                                         <div class="content">
-                                            <h4><a href="service-details.php">Sun-Driven Energy Solutions </a></h4>
-                                            <p>Solar energy is a sustainable power source harnessed from the sun's rays
+                                            <h4><a href="service-details.php">Solar Installation</a></h4>
+                                            <p>Clean installation with quality products, plus maintenance and support.
                                             </p>
                                         </div>
                                         <div class="btn-wrapper">
@@ -60,8 +60,8 @@
                                             </svg>
                                         </div>
                                         <div class="content">
-                                            <h4><a href="service-details.php">Sun-Driven Energy Solutions </a></h4>
-                                            <p>Solar energy is a sustainable power source harnessed from the sun's rays
+                                            <h4><a href="service-details.php">CCTV Installation</a></h4>
+                                            <p>Complete security system setup for monitoring and protection.
                                             </p>
                                         </div>
                                         <div class="btn-wrapper">
@@ -89,8 +89,8 @@
                                             </svg>
                                         </div>
                                         <div class="content">
-                                            <h4><a href="service-details.php">Sun-Driven Energy Solutions </a></h4>
-                                            <p>Solar energy is a sustainable power source harnessed from the sun's rays
+                                            <h4><a href="service-details.php">Internet Networking</a></h4>
+                                            <p>Stable network infrastructure for homes and businesses.
                                             </p>
                                         </div>
                                         <div class="btn-wrapper">

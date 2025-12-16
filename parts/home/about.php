@@ -35,45 +35,25 @@
                                                 <img src="assets/images/icon/subTitle1_1.png" alt="img">
                                                 About Us
                                             </span>
-                                            <h3 class="wow fadeInUp" data-wow-delay="0.3s">Harness the <span>Sun
-                                                    Solar</span>
-                                                Power Your Life</h3>
-                                            <p class="splt-txt wow" data-splitting>Solar energy is a sustainable power
-                                                source harnessed from the sun's rays,
-                                                utilized in various applications to reduce carbon
+                                            <h3 class="wow fadeInUp" data-wow-delay="0.3s">Reliable, modern <span>technology</span>
+                                                for homes and businesses</h3>
+                                            <p class="splt-txt wow" data-splitting>Guided by reliability, innovation, excellence, and customer-focused service, our expert team delivers tailored solar, security, networking, and tracking solutions that maximize efficiency and peace of mind.
                                             </p>
                                         </div>
                                     </div>
                                     <div class="content">
                                         <div class="check-mark-info">
                                             <div class="check-mark-item">
-                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Technical Support
-                                                </h5>
+                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Clean Installation</h5>
                                             </div>
                                             <div class="check-mark-item">
-                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Quailty Service
-                                                </h5>
+                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Product Quality</h5>
                                             </div>
-                                        </div>
-                                        <div class="progress-wrap style1 wow fadeInUp" data-wow-delay=".2s">
-                                            <div class="progress-meta style1">
-                                                <div class="title">Pure Sun Panels</div>
-                                                <div class="percentage">75%</div>
+                                            <div class="check-mark-item">
+                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Maintenance &amp; Support</h5>
                                             </div>
-                                            <div class="progress-container">
-                                                <div class="progress-bar" style="width: 75%;">
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="progress-wrap style1 botton-margin wow fadeInUp"
-                                            data-wow-delay=".2s">
-                                            <div class="progress-meta style2">
-                                                <div class="title">Pure Sun Panels</div>
-                                                <div class="percentage">90%</div>
-                                            </div>
-                                            <div class="progress-container">
-                                                <div class="progress-bar" style="width: 90%;">
-                                                </div>
+                                            <div class="check-mark-item">
+                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Client Orientation &amp; Training</h5>
                                             </div>
                                         </div>
                                         <div class="btn-wrapper">

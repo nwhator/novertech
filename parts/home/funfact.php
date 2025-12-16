@@ -8,41 +8,39 @@
                                     <img src="assets/images/icon/subTitle1_2.png" alt="img">
                                     Number Talks
                                 </span>
-                                <h3>Your Life Solar Energy <span class="title-yellow">Cleaner Greener</span></h3>
+                                <h3>Results that build <span class="title-yellow">confidence</span></h3>
                             </div>
                             <div class="side-title">
                                 <div class="side-title-wrapper">
-                                    <p>Solar energy is a sustainable power source harnessed from the sun's rays,
-                                        utilized in various applications to reduce carbon footprint and reliance on non
-                                    </p>
+                                    <p>Every project reflects reliability, innovation, and excellence, delivering efficiency, security, and long-term value.</p>
                                 </div>
                             </div>
                         </div>
                         <div class="counter-info">
                             <div class="content">
                                 <span>200</span><span>+</span>
-                                <p>Team member</p>
+                                <p>Installations Done</p>
                                 <div class="icon">
                                     <img src="assets/images/counter/counterIcon1_1.png" alt="img">
                                 </div>
                             </div>
                             <div class="content">
-                                <span>20</span><span>+</span>
-                                <p>Winning award</p>
+                                <span>6</span><span>+</span>
+                                <p>Services Offered</p>
                                 <div class="icon">
                                     <img src="assets/images/counter/counterIcon1_2.png" alt="img">
                                 </div>
                             </div>
                             <div class="content">
-                                <span>10</span><span>K+</span>
-                                <p>Complete project</p>
+                                <span>100</span><span>%</span>
+                                <p>Clean Installation</p>
                                 <div class="icon">
                                     <img src="assets/images/counter/counterIcon1_3.png" alt="img">
                                 </div>
                             </div>
                             <div class="content">
-                                <span>900</span><span>+</span>
-                                <p>Client review</p>
+                                <span>100</span><span>%</span>
+                                <p>Customer Focus</p>
                                 <div class="icon">
                                     <img src="assets/images/counter/counterIcon1_4.png" alt="img">
                                 </div>

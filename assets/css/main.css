@@ -52,8 +52,8 @@
   --body: #fff;
   --black: #000;
   --white: #fff;
-  --theme: #004540;
-  --theme2: #FFE175;
+  --theme: #67bed9;
+  --theme2: #ef3c3f;
   --header: #241442;
   --title: #252525;
   --orange: #F74F22;
@@ -3190,7 +3190,7 @@ span a {
   gap: 25px;
   margin-top: 15px;
   border-radius: 21.484px;
-  background: linear-gradient(180deg, #F5F5F5 0%, #FFE175 100%);
+  background: linear-gradient(180deg, #F5F5F5 0%, var(--theme2) 100%);
   max-width: 265px;
 }
 .about-counter-box.style1 .content .counter {
@@ -4001,12 +4001,12 @@ span a {
   background: var(--white);
 }
 .header-layout3 .sticky-wrapper.sticky .menu-area {
-  border-bottom: 0px solid #01534D;
+  border-bottom: 0px solid var(--theme);
 }
 .header-layout3 .menu-area {
   background: transparent;
   padding: 0;
-  border-bottom: 1px solid #01534D;
+  border-bottom: 1px solid var(--theme);
 }
 .header-layout3 .menu-area .header-button .btn-wrapper {
   height: 65px;
@@ -4667,7 +4667,7 @@ span a {
   color: var(--theme2);
 }
 .breadcumb .page-heading .breadcrumb-items li i {
-  color: #004540;
+  color: var(--theme);
   text-align: center;
   font-size: 16px;
   font-style: normal;
@@ -4725,7 +4725,7 @@ span a {
   width: 35px;
   height: 35px;
   border-radius: 999px;
-  background: #01534D;
+  background: var(--theme);
   font-size: 14px;
   font-style: normal;
   font-weight: 400;
@@ -4843,7 +4843,7 @@ span a {
   width: 35px;
   height: 35px;
   border-radius: 999px;
-  background: #01534D;
+  background: var(--theme);
   font-size: 14px;
   font-style: normal;
   font-weight: 400;
@@ -4944,7 +4944,7 @@ span a {
   z-index: 99;
 }
 .footer-section .footer-bottom .footer-bottom-wrapper {
-  border-top: 1px solid #01534D;
+  border-top: 1px solid var(--theme);
   padding: 30px;
 }
 @media (max-width: 991px) {
@@ -5015,7 +5015,7 @@ span a {
 }
 
 .footer-widgets-wrapper.style3 {
-  background-color: #004540;
+  background-color: var(--theme);
   padding: 80px 0 30px;
 }
 
@@ -5026,7 +5026,7 @@ span a {
 .single-footer-widget.style3 .footer-contact-info {
   padding: 40px;
   border-radius: 20px;
-  background: #01534D;
+  background: var(--theme);
   margin-bottom: 40px;
 }
 @media (max-width: 767px) {
@@ -5118,7 +5118,7 @@ span a {
   line-height: 115px;
   text-align: center;
   border-radius: 12.045px;
-  background-color: #01534D;
+  background-color: var(--theme);
 }
 @media (max-width: 450px) {
   .single-footer-widget.style3 .social-media li a {
@@ -5144,7 +5144,7 @@ span a {
 .single-footer-widget.style3 .menu-box {
   padding: 40px;
   border-radius: 20px;
-  background-color: #01534D;
+  background-color: var(--theme);
 }
 @media (max-width: 1199px) {
   .single-footer-widget.style3 .menu-box {
@@ -6294,7 +6294,7 @@ span a {
 }
 .testimonial-wrapper.style1 .testimonial-info .content {
   position: relative;
-  background: linear-gradient(180deg, #F5F5F5 0%, #FFE175 100%);
+  background: linear-gradient(180deg, #F5F5F5 0%, var(--theme2) 100%);
   border: 1px solid #E9E9E9;
   padding: 60px 62px 63px 60px;
   border-radius: 0 20px 20px 0;
@@ -7068,7 +7068,7 @@ span a {
 }
 .service-card.style1:hover {
   border-radius: 20px;
-  background: var(--Linear, linear-gradient(180deg, #F5F5F5 0%, #FFE175 100%), #FFE175);
+  background: var(--Linear, linear-gradient(180deg, #F5F5F5 0%, var(--theme2) 100%), var(--theme2));
 }
 .service-card.style1:hover .card-inner .icon {
   transform: rotateY(360deg);
@@ -7134,7 +7134,7 @@ span a {
   line-height: 80px;
   text-align: center;
   border-radius: 999px;
-  background: linear-gradient(180deg, #F5F5F5 0%, #FFE175 100%);
+  background: linear-gradient(180deg, #F5F5F5 0%, var(--theme2) 100%);
   -webkit-border-radius: 999px;
   -moz-border-radius: 999px;
   -ms-border-radius: 999px;
@@ -7334,7 +7334,7 @@ span a {
   line-height: 132px;
   text-align: center;
   border-radius: 999px;
-  background: linear-gradient(180deg, #F5F5F5 0%, #FFE175 100%);
+  background: linear-gradient(180deg, #F5F5F5 0%, var(--theme2) 100%);
 }
 .project-card.style3 .project-thumb .thumb {
   border-radius: 20px;
@@ -7442,7 +7442,7 @@ span a {
   position: relative;
   border-radius: 999px 999px 40px 40px;
   border: 2px solid #E9E9E9;
-  background: var(--Linear, linear-gradient(180deg, #F5F5F5 40%, #FFE175 100%), #004540);
+  background: var(--Linear, linear-gradient(180deg, #F5F5F5 40%, var(--theme2) 100%), var(--theme));
   -webkit-transition: background-color 0.5s ease;
   -o-transition: background-color 0.5s ease;
   transition: background-color 0.5s ease;
@@ -7478,7 +7478,7 @@ span a {
   color: #737373;
 }
 .team-card.style1 .thumb:hover .main-thumb {
-  background: var(--Linear, linear-gradient(180deg, #F5F5F5 40%, #004540 100%), #FFE175);
+  background: var(--Linear, linear-gradient(180deg, #F5F5F5 40%, var(--theme) 100%), var(--theme2));
 }
 
 .blog-card.style1 {
@@ -7608,7 +7608,7 @@ span a {
 }
 .blog-card.style2:hover .thumb-content {
   border-radius: 20px;
-  border-bottom: 4px solid #FFE175;
+  border-bottom: 4px solid var(--theme2);
 }
 @media (max-width: 1199px) {
   .blog-card.style3 {
@@ -8275,7 +8275,7 @@ span a {
   padding: 16px 30px;
   width: 100%;
   border-radius: 999px;
-  background-color: #01534D;
+  background-color: var(--theme);
   border: none;
   color: var(--white);
   font-family: "Jost", sans-serif;
@@ -8593,7 +8593,7 @@ span a {
   height: 40px;
   line-height: 40px;
   text-align: center;
-  border: 1px solid #01534D;
+  border: 1px solid var(--theme);
   margin-right: 30px;
 }
 @media (max-width: 1199px) {
@@ -8608,7 +8608,7 @@ span a {
     line-height: 25px;
     font-size: 12px;
     text-align: center;
-    border: 1px solid #01534D;
+    border: 1px solid var(--theme);
   }
 }
 @media (max-width: 1199px) {
@@ -9672,7 +9672,7 @@ span a {
 }
 .widget .single-widget {
   border-radius: 20px;
-  background: var(--Gray-700, #01534D);
+  background: var(--theme);
   padding: 32px 56px 32px 49px;
   margin-bottom: 30px;
 }
@@ -9793,7 +9793,7 @@ span a {
   top: 10px;
   right: 17px;
   font-size: 16px;
-  color: #004540;
+  color: var(--theme);
 }
 .main-sidebar.style2 .single-sidebar-widget.style2 {
   position: relative;
@@ -10002,7 +10002,7 @@ span a {
 .main-sidebar.style2 .single-sidebar-widget.style1 .checklist-boxes .box a .box-title i {
   margin-right: 15px;
   font-size: 16px;
-  color: #004540;
+  color: var(--theme);
   font-style: normal;
   font-weight: 900;
   line-height: normal;
@@ -10040,7 +10040,7 @@ span a {
   content: "";
   width: 100%;
   height: 100%;
-  background: #004540;
+  background: var(--theme);
   backdrop-filter: blur(15px);
   top: 0;
   left: 0;
@@ -10071,7 +10071,7 @@ span a {
   width: 86px;
   height: 86px;
   line-height: 96px;
-  background-color: #01534D;
+  background-color: var(--theme);
   text-align: center;
   border-radius: 50%;
   -webkit-border-radius: 50%;
@@ -10109,7 +10109,7 @@ span a {
 .main-sidebar.style2 .single-download-widget.style1 .download-box {
   padding: 20px 30px;
   border-radius: 20px;
-  border: 1px solid #004540;
+  border: 1px solid var(--theme);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -10471,7 +10471,7 @@ span a {
   width: 40px;
   height: 1px;
   transform: rotate(90deg);
-  background-color: #004540;
+  background-color: var(--theme);
 }
 .blog-details-wrapper .blog-details-content .next-prev-wrap .next-btn a {
   color: var(--title);
@@ -10563,7 +10563,7 @@ span a {
   display: inline-block;
   padding: 10px 20px;
   border-radius: 999px;
-  border: 1px solid #004540;
+  border: 1px solid var(--theme);
   color: var(--title);
   font-family: "Jost", sans-serif;
   font-size: 18px;
@@ -10886,7 +10886,7 @@ span a {
 .main-sidebar.style1 .single-sidebar-widget.style1 .checklist-boxes .box a .box-title i {
   margin-right: 15px;
   font-size: 16px;
-  color: #004540;
+  color: var(--theme);
   font-style: normal;
   font-weight: 900;
   line-height: normal;
@@ -10987,7 +10987,7 @@ span a {
 .main-sidebar.style1 .single-download-widget.style1 .download-box {
   padding: 20px 30px;
   border-radius: 20px;
-  border: 1px solid #004540;
+  border: 1px solid var(--theme);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -11030,7 +11030,7 @@ span a {
   font-weight: 700;
   line-height: 40px;
   border-radius: 999px;
-  background-color: #004540;
+  background-color: var(--theme);
 }
 @media (max-width: 767px) {
   .main-sidebar.style1 .single-sidebar-widget.style1 .project-info-wrapper .title {
@@ -11367,7 +11367,7 @@ span a {
 .main-sidebar.style1 .single-sidebar-widget.style1 .checklist-boxes .box a .box-title i {
   margin-right: 15px;
   font-size: 16px;
-  color: #004540;
+  color: var(--theme);
   font-style: normal;
   font-weight: 900;
   line-height: normal;
@@ -11478,7 +11478,7 @@ span a {
 .main-sidebar.style1 .single-download-widget.style1 .download-box {
   padding: 20px 30px;
   border-radius: 20px;
-  border: 1px solid #004540;
+  border: 1px solid var(--theme);
   display: flex;
   align-items: center;
   justify-content: space-between;

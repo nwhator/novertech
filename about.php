@@ -1,4 +1,4 @@
-<?php $head_title="About || Solstar || Solstar PHP Template"?>
+<?php $head_title="About || Novertech"?>
 <?php require_once('parts/layout/top-layout.php'); ?>
 <!-- header -->
 <?php require_once('parts/header/header.php'); ?>
@@ -46,44 +46,30 @@ require_once('parts/page-title.php');
                                                 <img src="assets/images/icon/subTitle1_1.png" alt="img">
                                                 About Us
                                             </span>
-                                            <h3 class="wow fadeInUp">Harness the <span>Sun Solar</span>
-                                                Power
-                                                Your Life</h3>
-                                            <p>Solar energy is a sustainable power source harnessed from the sun's rays,
-                                                utilized in various applications to reduce carbon
-                                            </p>
+                                            <h3 class="wow fadeInUp">Reliable, cutting-edge <span>technology</span>
+                                                solutions</h3>
+                                            <p>We supply and deliver reliable and cutting-edge technology solutions designed for residential and commercial clients. Our services span across solar and inverter installations, CCTV and surveillance systems, high-speed internet setup, smart car tracking solutions, and integrated security technologies.</p>
                                         </div>
                                     </div>
                                     <div class="content">
                                         <div class="check-mark-info">
                                             <div class="check-mark-item">
-                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Technical Support
-                                                </h5>
+                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Reliability</h5>
                                             </div>
                                             <div class="check-mark-item">
-                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Quailty Service
-                                                </h5>
+                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Innovation</h5>
+                                            </div>
+                                            <div class="check-mark-item">
+                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Excellence</h5>
+                                            </div>
+                                            <div class="check-mark-item">
+                                                <h5><i class="fa-sharp fa-solid fa-circle-check"></i>Customer-focused service</h5>
                                             </div>
                                         </div>
-                                        <div class="progress-wrap style1 wow fadeInUp" data-wow-delay=".2s">
-                                            <div class="progress-meta style1">
-                                                <div class="title">Pure Sun Panels</div>
-                                                <div class="percentage">75%</div>
-                                            </div>
-                                            <div class="progress-container">
-                                                <div class="progress-bar" style="width: 75%;">
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="progress-wrap style1 botton-margin wow fadeInUp"
-                                            data-wow-delay=".2s">
-                                            <div class="progress-meta style2">
-                                                <div class="title">Pure Sun Panels</div>
-                                                <div class="percentage">90%</div>
-                                            </div>
-                                            <div class="progress-container">
-                                                <div class="progress-bar" style="width: 90%;">
-                                                </div>
+                                        <div class="title-section style3" style="margin-top: 25px;">
+                                            <div class="title-content style1">
+                                                <h4 class="wow fadeInUp">Global <span>Expertise</span></h4>
+                                                <p>We bring world-class technology solutions to your doorstep. Through strong partnerships with leading global brands, we access cutting-edge equipment and technical expertise that power every service we deliver. Every project we execute reflects our commitment to reliability, innovation, and excellence, ensuring our clients enjoy efficiency, security, and long-term value.</p>
                                             </div>
                                         </div>
                                         <div class="btn-wrapper">
@@ -103,41 +89,41 @@ require_once('parts/page-title.php');
                     <div class="scrolling-wrap bg-2">
                         <div class="comm">
                             <div><img src="assets/images/icon/textSliderIcon1_1.png" alt="img"></div>
-                            <div class="cmn-textslide-1">Eco Sun Systems</div>
+                            <div class="cmn-textslide-1">Solar &amp; Inverter</div>
                             <div><img src="assets/images/icon/textSliderIcon1_2.png" alt="img"></div>
-                            <div class="cmn-textslide-2">Sun Stream Power</div>
+                            <div class="cmn-textslide-2">CCTV Surveillance</div>
                             <div><img src="assets/images/icon/textSliderIcon1_3.png" alt="img"></div>
-                            <div class="cmn-textslide-1">Radiant Renew</div>
+                            <div class="cmn-textslide-1">Internet Networking</div>
                             <div><img src="assets/images/icon/textSliderIcon1_2.png" alt="img"></div>
-                            <div class="cmn-textslide-2">Solar Sage Energy</div>
+                            <div class="cmn-textslide-2">Car GPS Tracking</div>
                             <div><img src="assets/images/icon/textSliderIcon1_1.png" alt="img"></div>
-                            <div class="cmn-textslide-1">Eco Sun Systems</div>
+                            <div class="cmn-textslide-1">Intercom Systems</div>
                             <div><img src="assets/images/icon/textSliderIcon1_2.png" alt="img"></div>
-                            <div class="cmn-textslide-2">Sun Stream Power</div>
+                            <div class="cmn-textslide-2">Fire Alarm Systems</div>
                             <div><img src="assets/images/icon/textSliderIcon1_3.png" alt="img"></div>
-                            <div class="cmn-textslide-1">Radiant Renew</div>
+                            <div class="cmn-textslide-1">Integrated Security</div>
                             <div><img src="assets/images/icon/textSliderIcon1_2.png" alt="img"></div>
-                            <div class="cmn-textslide-2">Solar Sage Energy</div>
+                            <div class="cmn-textslide-2">Maintenance &amp; Support</div>
 
 
                         </div>
                         <div class="comm">
                             <div><img src="assets/images/icon/textSliderIcon1_1.png" alt="img"></div>
-                            <div class="cmn-textslide-1">Eco Sun Systems</div>
+                            <div class="cmn-textslide-1">Solar &amp; Inverter</div>
                             <div><img src="assets/images/icon/textSliderIcon1_2.png" alt="img"></div>
-                            <div class="cmn-textslide-2">Sun Stream Power</div>
+                            <div class="cmn-textslide-2">CCTV Surveillance</div>
                             <div><img src="assets/images/icon/textSliderIcon1_3.png" alt="img"></div>
-                            <div class="cmn-textslide-1">Radiant Renew</div>
+                            <div class="cmn-textslide-1">Internet Networking</div>
                             <div><img src="assets/images/icon/textSliderIcon1_2.png" alt="img"></div>
-                            <div class="cmn-textslide-2">Solar Sage Energy</div>
+                            <div class="cmn-textslide-2">Car GPS Tracking</div>
                             <div><img src="assets/images/icon/textSliderIcon1_1.png" alt="img"></div>
-                            <div class="cmn-textslide-1">Eco Sun Systems</div>
+                            <div class="cmn-textslide-1">Intercom Systems</div>
                             <div><img src="assets/images/icon/textSliderIcon1_2.png" alt="img"></div>
-                            <div class="cmn-textslide-2">Sun Stream Power</div>
+                            <div class="cmn-textslide-2">Fire Alarm Systems</div>
                             <div><img src="assets/images/icon/textSliderIcon1_3.png" alt="img"></div>
-                            <div class="cmn-textslide-1">Radiant Renew</div>
+                            <div class="cmn-textslide-1">Integrated Security</div>
                             <div><img src="assets/images/icon/textSliderIcon1_2.png" alt="img"></div>
-                            <div class="cmn-textslide-2">Solar Sage Energy</div>
+                            <div class="cmn-textslide-2">Maintenance &amp; Support</div>
                         </div>
                     </div>
                 </div>
@@ -153,41 +139,39 @@ require_once('parts/page-title.php');
                                     <img src="assets/images/icon/subTitle1_2.png" alt="img">
                                     Number Talks
                                 </span>
-                                <h3>Your Life Solar Energy <span class="title-yellow">Cleaner Greener</span></h3>
+                                <h3>Results that build <span class="title-yellow">confidence</span></h3>
                             </div>
                             <div class="side-title">
                                 <div class="side-title-wrapper">
-                                    <p>Solar energy is a sustainable power source harnessed from the sun's rays,
-                                        utilized in various applications to reduce carbon footprint and reliance on non
-                                    </p>
+                                    <p>Every project is executed with professionalism, precision, and a commitment to empowering our clients through dependable technology.</p>
                                 </div>
                             </div>
                         </div>
                         <div class="counter-info">
                             <div class="content">
                                 <span>200</span><span>+</span>
-                                <p>Team member</p>
+                                <p>Installations Done</p>
                                 <div class="icon">
                                     <img src="assets/images/counter/counterIcon1_1.png" alt="img">
                                 </div>
                             </div>
                             <div class="content">
-                                <span>20</span><span>+</span>
-                                <p>Winning award</p>
+                                <span>6</span><span>+</span>
+                                <p>Services Offered</p>
                                 <div class="icon">
                                     <img src="assets/images/counter/counterIcon1_2.png" alt="img">
                                 </div>
                             </div>
                             <div class="content">
-                                <span>10</span><span>K+</span>
-                                <p>Complete project</p>
+                                <span>100</span><span>%</span>
+                                <p>Clean Installation</p>
                                 <div class="icon">
                                     <img src="assets/images/counter/counterIcon1_3.png" alt="img">
                                 </div>
                             </div>
                             <div class="content">
-                                <span>900</span><span>+</span>
-                                <p>Client review</p>
+                                <span>100</span><span>%</span>
+                                <p>Customer Focus</p>
                                 <div class="icon">
                                     <img src="assets/images/counter/counterIcon1_4.png" alt="img">
                                 </div>

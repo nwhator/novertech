@@ -7,13 +7,9 @@
                                 <div class="contact-left-items wow fadeInLeft">
                                     <div class="title-section style3">
                                         <div class="title-content style1">
-                                            <h3 class="wow fadeInUp" data-wow-delay="0.3s">Get In <span>Touch</span>
+                                            <h3 class="wow fadeInUp" data-wow-delay="0.3s">Book appointment for <span>Training</span>
                                             </h3>
-                                            <p class="splt-txt wow" data-splitting>Solar energy is a sustainable power
-                                                source harnessed from the sun's rays,
-                                                utilized in various
-                                                applications to reduce carbon
-                                            </p>
+                                            <p class="splt-txt wow" data-splitting>Get onboarding, guidance, and hands-on training, so you understand system operation, maintenance procedures, and key safety features.</p>
                                         </div>
                                     </div>
                                     <div class="contact-info-items">
@@ -74,7 +70,7 @@
                                                     style="visibility: visible; animation-delay: 0.7s; animation-name: fadeInUp;">
                                                     <div class="form-clt envelope">
                                                         <textarea name="message" id="message"
-                                                            placeholder="Write your company name... "></textarea>
+                                                            placeholder="Tell us what you need (service, location, preferred date/time)"></textarea>
                                                     </div>
                                                 </div>
                                                 <div class="check-box">
@@ -86,7 +82,7 @@
                                                     </p>
                                                 </div>
                                                 <div class="btn-wrapper">
-                                                    <button class="gt-btn style1 gt-btn-icon-1">Send Message</button>
+                                                    <button class="gt-btn style1 gt-btn-icon-1">Book Appointment</button>
                                                 </div>
                                             </div>
                                         </form>

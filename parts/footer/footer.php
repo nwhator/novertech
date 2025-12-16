@@ -100,7 +100,7 @@
                     <div class="container">
                         <div class="footer-bottom-wrapper d-flex align-items-center justify-content-between">
                             <p class="wow fadeInLeft" data-wow-delay=".3s">
-                                © <a href="index.php">Solstar</a> 2025 | All Rights Reserved
+                                © <a href="index.php">Novertech</a> 2025 | All Rights Reserved
                             </p>
                             <ul class="footer-services wow fadeInRight" data-wow-delay=".5s">
                                 <li><a href="contact.php">Terms & Condition</a></li>

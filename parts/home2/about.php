@@ -15,7 +15,7 @@
                                             <div class="icon-shape">
                                                 <img src="assets/images/icon/aboutIcon2_1.png" alt="img">
                                             </div>
-                                            <span>250</span><span>+</span>
+                                            <span>6</span><span>+</span>
                                             <p>Services we provide</p>
                                         </div>
                                         <div class="thumb-info">
@@ -34,34 +34,32 @@
                                                 <img src="assets/images/icon/subTitle1_1.png" alt="img">
                                                 About Us
                                             </span>
-                                            <h3>Let the Sun Light Up Your Home Go Green </h3>
+                                            <h3>Reliable solutions you can count on</h3>
                                         </div>
                                     </div>
                                     <div class="content">
                                         <div class="progress-wrap style1 wow fadeInUp" data-wow-delay=".2s">
                                             <div class="progress-meta style1">
-                                                <div class="title">Pure Sun Panels</div>
-                                                <div class="percentage">75%</div>
+                                                <div class="title">Clean Installation</div>
+                                                <div class="percentage">100%</div>
                                             </div>
                                             <div class="progress-container">
-                                                <div class="progress-bar" style="width: 75%;">
+                                                <div class="progress-bar" style="width: 100%;">
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="progress-wrap style1 botton-margin wow fadeInUp"
                                             data-wow-delay=".2s">
                                             <div class="progress-meta style2">
-                                                <div class="title">Pure Sun Panels</div>
-                                                <div class="percentage">90%</div>
+                                                <div class="title">Support &amp; Maintenance</div>
+                                                <div class="percentage">100%</div>
                                             </div>
                                             <div class="progress-container">
-                                                <div class="progress-bar" style="width: 90%;">
+                                                <div class="progress-bar" style="width: 100%;">
                                                 </div>
                                             </div>
                                         </div>
-                                        <p>Solar energy is a sustainable and renewable source of power that harnesses
-                                            sunlight to generate electricity the Solar panels capture sunlight and
-                                            convert Solar
+                                        <p>Novertech provides reliable and cutting-edge technology solutions, specializing in solar installation, security systems, and advanced networking services.
                                         </p>
                                         <div class="btn-wrapper">
                                             <a class="gt-btn style1 gt-btn-icon-1" href="about.php">Read More</a>

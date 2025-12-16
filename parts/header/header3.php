@@ -10,7 +10,7 @@
                         <div class="col-auto">
                             <div class="header-logo">
                                 <a href='#'>
-                                    <img src="assets/images/logo/headerLogo1_1.png" alt="solstar">
+                                    <img src="assets/images/logo/headerLogo1_1.png" alt="Novertech">
                                 </a>
                             </div>
                         </div>

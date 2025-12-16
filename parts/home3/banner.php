@@ -18,9 +18,8 @@
                                             </div>
                                             <div class="rate">4.5 of 5</div>
                                         </div>
-                                        <h1>Solar Installation <br> Say Yes to Solar Light Up Your Life with Solar </h1>
-                                        <p class="text">Solar energy is a sustainable power source harnessed from the
-                                            sun's rays, utilized in various applications to reduce carbon</p>
+                                        <h1>Reliable Technology Solutions <br> Built for security and connection</h1>
+                                        <p class="text">Novertech provides reliable and cutting-edge technology solutions, specializing in solar installation, security systems, and advanced networking services.</p>
                                         <div class="intro-meta">
                                             <div class="btn-wrapper">
                                                 <a class="gt-btn style7 gt-btn-icon-2" href="contact.php">Get

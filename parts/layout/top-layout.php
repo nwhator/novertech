@@ -6,9 +6,9 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="author" content="mugli">
-    <meta name="description" content="Solstar - Solar & Renewable Energy Laravel Template">
+    <meta name="description" content="Novertech - Reliable & cutting-edge technology solutions">
     <!-- ======== Page title ============ -->
-   <title><?php echo $head_title; ?></title>
+    <title><?php echo $head_title; ?></title>
     <!--<< Favcion >>-->
     <link rel="shortcut icon" href="assets/images/favicon.png">
     <!--<< Bootstrap min.css >>-->

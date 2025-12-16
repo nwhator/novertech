@@ -4,20 +4,20 @@
                     <div class="container">
                         <div class="counter-info">
                             <div class="content">
-                                <span class="counters-item">200</span>
-                                <p>Team Member</p>
+                                <span class="counters-item">200</span><span>+</span>
+                                <p>Installations Done</p>
                             </div>
                             <div class="content">
-                                <span class="counters-item">20</span>
-                                <p>Winning Award</p>
+                                <span class="counters-item">6</span><span>+</span>
+                                <p>Services Offered</p>
                             </div>
                             <div class="content">
-                                <span class="counters-item">300</span>
-                                <p>Winning Award</p>
+                                <span class="counters-item">100</span><span>%</span>
+                                <p>Clean Installation</p>
                             </div>
                             <div class="content">
-                                <span class="counters-item">10</span><span>K</span>
-                                <p>Complete project</p>
+                                <span class="counters-item">100</span><span>%</span>
+                                <p>Customer Focus</p>
                             </div>
                         </div>
                     </div>

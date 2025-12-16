@@ -6,13 +6,11 @@
                             <div class="col-xl-4 col-md-6">
                                 <div class="achievement-card style3">
                                     <div class="box-heading">
-                                        <div class="number">200</div>
-                                        <div class="text">Team Member</div>
+                                        <div class="number">200+</div>
+                                        <div class="text">Installations Done</div>
                                     </div>
                                     <p class="box-text">
-                                        Solar energy is a sustainable power source harnessed from the sun's rays,
-                                        utilized in a various applications to reduce carbon the footprint and reliance
-                                        on non
+                                        Proven delivery with clean installation, product quality, and ongoing support.
                                     </p>
                                 </div>
                             </div>
@@ -23,11 +21,11 @@
                                     </div>
                                     <div class="box-content">
                                         <div class="box-heading">
-                                            <div class="number">300</div>
-                                            <div class="text">Client Review</div>
+                                            <div class="number">6+</div>
+                                            <div class="text">Services Offered</div>
                                         </div>
                                         <p class="box-text">
-                                            Solar energy is a sustainable power source harnessed from the sun's rays
+                                            Solar, CCTV, networking, intercom, fire alarm, and GPS tracking.
                                         </p>
                                     </div>
                                 </div>
@@ -35,13 +33,11 @@
                             <div class="col-xl-4 col-md-6">
                                 <div class="achievement-card style3">
                                     <div class="box-heading">
-                                        <div class="number">10k</div>
-                                        <div class="text">Complete project</div>
+                                        <div class="number">100%</div>
+                                        <div class="text">Customer Focus</div>
                                     </div>
                                     <p class="box-text">
-                                        Solar energy is a sustainable power source harnessed from the sun's rays,
-                                        utilized in a various applications to reduce carbon the footprint and reliance
-                                        on non
+                                        Client orientation and training, plus maintenance and support.
                                     </p>
                                 </div>
                             </div>

@@ -1,4 +1,4 @@
-<?php $head_title="Blog Details || Solstar || Solstar PHP Template"?>
+<?php $head_title="Blog Details || Novertech"?>
 <?php require_once('parts/layout/top-layout.php'); ?>
 <!-- header -->
 <?php require_once('parts/header/header.php'); ?>
@@ -208,7 +208,7 @@ require_once('parts/page-title.php');
                                 <div class="comment-form-title">Leave A Comment</div>
 
                                 <div class="contact-content wow fadeInRight" data-wow-delay=".7s">
-                                    <form action="https://etorisoft.com/html/solstar/contact.php" id="contact-form" method="POST"
+                                    <form action="contact.php" id="contact-form" method="POST"
                                         class="contact-form-items">
                                         <div class="row">
                                             <div class="col-lg-6 wow fadeInUp" data-wow-delay=".3s">

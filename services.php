@@ -1,4 +1,4 @@
-<?php $head_title="Service || Solstar || Solstar PHP Template"?>
+<?php $head_title="Services || Novertech"?>
 <?php require_once('parts/layout/top-layout.php'); ?>
 <!-- header -->
 <?php require_once('parts/header/header.php'); ?>
@@ -34,12 +34,11 @@ require_once('parts/page-title.php');
                                     </svg>
                                 </div>
                                 <h3>
-                                    <a href="service-details.php">Sun-Driven Energy Solutions </a>
+                                    <a href="service-details.php">Solar Energy Solutions</a>
                                 </h3>
-                                <p class="text">Solar energy is a sustainable power source harnessed from the
-                                    sun's rays</p>
+                                <p class="text">Reliable solar and inverter systems for steady, uninterrupted power and long-term value.</p>
                                 <div class="btn-wrapper">
-                                    <a class="gt-btn  gt-btn-icon-2" href="blog_delails.php">Read
+                                    <a class="gt-btn  gt-btn-icon-2" href="service-details.php">Read
                                         More</a>
                                 </div>
                             </div>
@@ -67,12 +66,11 @@ require_once('parts/page-title.php');
                                     </svg>
                                 </div>
                                 <h3>
-                                    <a href="service-details.php">Let the Sun Light Up Your Hom</a>
+                                    <a href="service-details.php">CCTV Surveillance Cameras</a>
                                 </h3>
-                                <p class="text">Solar energy is a sustainable power source harnessed from the
-                                    sun's rays</p>
+                                <p class="text">High-definition CCTV with remote viewing, smart alerts, and professional installation.</p>
                                 <div class="btn-wrapper">
-                                    <a class="gt-btn  gt-btn-icon-2" href="blog_delails.php">Read
+                                    <a class="gt-btn  gt-btn-icon-2" href="service-details.php">Read
                                         More</a>
                                 </div>
                             </div>
@@ -100,12 +98,11 @@ require_once('parts/page-title.php');
                                     </svg>
                                 </div>
                                 <h3>
-                                    <a href="service-details.php">Harness the Sun's Energy</a>
+                                    <a href="service-details.php">Internet Networking</a>
                                 </h3>
-                                <p class="text">Solar energy is a sustainable power source harnessed from the
-                                    sun's rays</p>
+                                <p class="text">Fast, stable, and well-structured networks for homes, offices, and large facilities.</p>
                                 <div class="btn-wrapper">
-                                    <a class="gt-btn  gt-btn-icon-2" href="blog_delails.php">Read
+                                    <a class="gt-btn  gt-btn-icon-2" href="service-details.php">Read
                                         More</a>
                                 </div>
                             </div>
@@ -133,12 +130,11 @@ require_once('parts/page-title.php');
                                     </svg>
                                 </div>
                                 <h3>
-                                    <a href="service-details.php">Eco-Friendly Energy Solar Style</a>
+                                    <a href="service-details.php">Intercom System</a>
                                 </h3>
-                                <p class="text">Solar energy is a sustainable power source harnessed from the
-                                    sun's rays</p>
+                                <p class="text">Modern intercom installation, configuration, and maintenance for seamless communication and better security.</p>
                                 <div class="btn-wrapper">
-                                    <a class="gt-btn  gt-btn-icon-2" href="blog_delails.php">Read
+                                    <a class="gt-btn  gt-btn-icon-2" href="service-details.php">Read
                                         More</a>
                                 </div>
                             </div>
@@ -166,12 +162,11 @@ require_once('parts/page-title.php');
                                     </svg>
                                 </div>
                                 <h3>
-                                    <a href="service-details.php">Your Life with Solar</a>
+                                    <a href="service-details.php">Fire Alarm System</a>
                                 </h3>
-                                <p class="text">Solar energy is a sustainable power source harnessed from the
-                                    sun's rays</p>
+                                <p class="text">Early detection with smoke/heat sensors, loud alarms, and professional installation for maximum safety.</p>
                                 <div class="btn-wrapper">
-                                    <a class="gt-btn  gt-btn-icon-2" href="blog_delails.php">Read
+                                    <a class="gt-btn  gt-btn-icon-2" href="service-details.php">Read
                                         More</a>
                                 </div>
                             </div>
@@ -199,12 +194,11 @@ require_once('parts/page-title.php');
                                     </svg>
                                 </div>
                                 <h3>
-                                    <a href="service-details.php">Solar Energy for a Brighter</a>
+                                    <a href="service-details.php">Car GPS Tracking</a>
                                 </h3>
-                                <p class="text">Solar energy is a sustainable power source harnessed from the
-                                    sun's rays</p>
+                                <p class="text">Real-time location, movement alerts, geofencing, and app control, with no monthly subscription required.</p>
                                 <div class="btn-wrapper">
-                                    <a class="gt-btn  gt-btn-icon-2" href="blog_delails.php">Read
+                                    <a class="gt-btn  gt-btn-icon-2" href="service-details.php">Read
                                         More</a>
                                 </div>
                             </div>
@@ -225,10 +219,7 @@ require_once('parts/page-title.php');
                             <div class="title-section style3">
                                 <div class="title-content style1">
                                     <h3>Get In <span>Touch</span></h3>
-                                    <p>Solar energy is a sustainable power source harnessed from the sun's rays,
-                                        utilized in various
-                                        applications to reduce carbon
-                                    </p>
+                                    <p>Tell us what you need, and our team will recommend the best solution for your home or business.</p>
                                 </div>
                             </div>
                             <div class="contact-info-items">
@@ -255,7 +246,7 @@ require_once('parts/page-title.php');
                         <div class="contact-right-items">
                             <div class="contact-content style2 wow fadeInRight" data-wow-delay=".7s"
                                 style="visibility: visible; animation-delay: 0.7s; animation-name: fadeInRight;">
-                                <form action="https://etorisoft.com/html/solstar/contact.php" id="contact-form" method="POST" class="contact-form-items">
+                                <form action="contact.php" id="contact-form" method="POST" class="contact-form-items">
                                     <div class="row">
                                         <div class="col-lg-6 wow fadeInUp" data-wow-delay=".3s"
                                             style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">

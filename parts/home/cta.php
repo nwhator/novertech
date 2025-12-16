@@ -25,7 +25,7 @@
                                 <div class="cta-card style1">
                                     <div class="card-inner">
                                         <div class="content">
-                                            <h3>Soak Up the Sun Save <span>the Planet</span></h3>
+                                            <h3>Dependable tech that delivers <span>peace of mind</span></h3>
                                         </div>
                                     </div>
                                 </div>
@@ -35,8 +35,7 @@
                                     <div class="card-inner border-left">
                                         <div class="content">
                                             <div class="btn-wrapper">
-                                                <a class="gt-btn style4 gt-btn-icon-1" href="contact.php">Contact
-                                                    Us</a>
+                                                <a class="gt-btn style4 gt-btn-icon-1" href="contact.php">Book Appointment</a>
                                             </div>
                                         </div>
                                     </div>

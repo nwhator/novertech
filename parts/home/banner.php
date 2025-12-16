@@ -10,14 +10,11 @@
                                 <div class="col-xl-6">
                                     <div class="intro-left-part">
                                         <div class="title-section style1">
-                                            <span class="sub-title text-dark">Solar Care</span>
-                                            <h1 class="wow">Harness the Sun's
-                                                <span>Energy</span> Today
+                                            <span class="sub-title text-dark">Novertech</span>
+                                            <h1 class="wow">Reliable <span>Technology</span>
+                                                Solutions
                                             </h1>
-                                            <p class="splt-txt wow" data-splitting>Solar energy is a sustainable power
-                                                source harnessed from the sun's rays,
-                                                utilized in various applications to reduce carbon
-                                            </p>
+                                            <p class="splt-txt wow" data-splitting>We supply and deliver reliable and cutting-edge technology solutions for residential and commercial clients, from solar and inverter installations to CCTV surveillance, high-speed internet, car GPS tracking, and integrated security.</p>
                                         </div>
                                         <div class="btn-wrapper">
                                             <a class="gt-btn style2 gt-btn-icon-2" href="contact.php">Get a quote</a>

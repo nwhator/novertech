@@ -10,8 +10,7 @@
                                             <img src="assets/images/icon/featureIcon1_1.png" alt="img">
                                         </div>
                                         <div class="content">
-                                            <h4 class="splt-txt wow" data-splitting>Eco-Friendly Energy Solar Style Your
-                                                Life</h4>
+                                            <h4 class="splt-txt wow" data-splitting>Reliable installations and clean finishing</h4>
                                         </div>
                                     </div>
                                 </div>
@@ -23,8 +22,7 @@
                                             <img src="assets/images/icon/featureIcon1_2.png" alt="img">
                                         </div>
                                         <div class="content">
-                                            <h4 class="splt-txt wow" data-splitting>Solar Energy Greener Better Soak Up
-                                            </h4>
+                                            <h4 class="splt-txt wow" data-splitting>Innovative solutions built for long-term value</h4>
                                         </div>
                                     </div>
                                 </div>
@@ -36,8 +34,7 @@
                                             <img src="assets/images/icon/featureIcon1_3.png" alt="img">
                                         </div>
                                         <div class="content">
-                                            <h4 class="splt-txt wow" data-splitting>Solar Energy for a Brighter Tomorrow
-                                                Radiate </h4>
+                                            <h4 class="splt-txt wow" data-splitting>Customer-focused support and training</h4>
                                         </div>
                                     </div>
                                 </div>

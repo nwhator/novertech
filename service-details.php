@@ -1,4 +1,4 @@
-<?php $head_title="Service Details || Solstar || Solstar PHP Template"?>
+<?php $head_title="Service Details || Novertech"?>
 <?php require_once('parts/layout/top-layout.php'); ?>
 <!-- header -->
 <?php require_once('parts/header/header.php'); ?>

@@ -1,10 +1,10 @@
 /*-----------------------------------------------------------------
-Theme Name: Solstar
+Theme Name: Novertech
 Author: Mugli
 Author URI: https://themeforest.net/user/mugli  
 Developer: Masirul Islam -Skype:live:.cid.a84d5013f6e833cc
 Version: 1.0.0 
-Description: Solstar - Solar & Renewable Energy Html Template  <
+Description: Novertech - Technology Solutions Website Template  <
 
 -------------------------------------------------------------------
 JS TABLE OF CONTENTS

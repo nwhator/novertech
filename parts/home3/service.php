@@ -6,9 +6,9 @@
                             <div class="title-content">
                                 <span class="sub-title text-dark">
                                     <img src="assets/images/icon/subTitle1_1.png" alt="img">
-                                    Latest Service
+                                    Our Services
                                 </span>
-                                <h3> Solar Energy, Brightening Future Ahead </h3>
+                                <h3>Technology services that fit your needs</h3>
                             </div>
                         </div>
                         <div class="row">
@@ -21,8 +21,7 @@
                                                 src="assets/images/service/serviceCardThumb3_1.jpg" alt="thumb"> </a>
                                     </div>
                                     <div class="content">
-                                        <h4><a href="service-details.php">Bright Sun Technologies
-                                                Sun Solutions</a></h4>
+                                        <h4><a href="service-details.php">Solar Installation</a></h4>
 
                                         <div class="btn-wrapper">
                                             <a class="gt-btn style5 gt-btn-icon-2" href="service-details.php">Read
@@ -40,8 +39,7 @@
                                                 src="assets/images/service/serviceCardThumb3_2.jpg" alt="thumb"> </a>
                                     </div>
                                     <div class="content">
-                                        <h4><a href="service-details.php">Renew Solar Services
-                                                Sun Solutions</a></h4>
+                                        <h4><a href="service-details.php">CCTV Installation</a></h4>
 
                                         <div class="btn-wrapper">
                                             <a class="gt-btn style5 gt-btn-icon-2" href="service-details.php">Read
@@ -59,8 +57,7 @@
                                                 src="assets/images/service/serviceCardThumb3_3.jpg" alt="thumb"> </a>
                                     </div>
                                     <div class="content">
-                                        <h4><a href="service-details.php">Sun Power Innovations
-                                                Sun Solutions</a></h4>
+                                        <h4><a href="service-details.php">Internet Networking</a></h4>
 
                                         <div class="btn-wrapper">
                                             <a class="gt-btn style5 gt-btn-icon-2" href="service-details.php">Read
